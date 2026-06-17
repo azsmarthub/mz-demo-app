@@ -1,0 +1,1 @@
+{ "name": "mz-demo-app", "version": "1.0.0", "description": "MZPanel container build-from-git demo", "scripts": { "start": "node server.js" } }
